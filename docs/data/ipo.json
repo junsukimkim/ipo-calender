@@ -2,63 +2,14 @@
   "ok": true,
   "source": "dart-dsac008(calendar) + classify-by-filing(viewer.do) + mode-filter",
   "range": {
-    "start": "2026-11-28",
-    "end": "2027-01-12"
+    "start": "2026-12-01",
+    "end": "2027-01-15"
   },
   "mode": "ipo",
-  "last_updated_kst": "2026-11-28",
+  "last_updated_kst": "2026-12-01",
   "count": 0,
   "items": [],
   "_debug": [
-    {
-      "y": 2026,
-      "m": 11,
-      "fetch": {
-        "method": "POST",
-        "status": 200,
-        "content_type": "text/html; charset=UTF-8",
-        "bytes": 53110,
-        "decoded_charset": "utf-8",
-        "event_score": 29,
-        "cookie_names": [
-          "WMONID",
-          "JSESSIONID"
-        ],
-        "requested": {
-          "y": 2026,
-          "m": 11
-        },
-        "bootstrap": {
-          "status": 200,
-          "bytes": 53110,
-          "decoded_charset": "utf-8",
-          "event_score": 29
-        }
-      },
-      "parse": {
-        "ok": true,
-        "anchors_total": 87,
-        "anchors_matched": 29,
-        "events": 29,
-        "sample_matched_texts": [
-          "코동원파츠 [시작]",
-          "코바로팜 [시작]",
-          "코상지건설 [시작]",
-          "코넥스아이 [시작]",
-          "코동원파츠 [종료]",
-          "코바로팜 [종료]",
-          "코상지건설 [종료]",
-          "코넥스아이 [종료]",
-          "기스탁키퍼 [종료]",
-          "코영광와이케이엠씨 [시작]",
-          "코영광와이케이엠씨 [종료]",
-          "코옵토닉스 [시작]",
-          "코에이엘로봇 [시작]",
-          "코옵토닉스 [종료]",
-          "유삼성바이오로직스 [시작]"
-        ]
-      }
-    },
     {
       "y": 2026,
       "m": 12,
@@ -66,9 +17,9 @@
         "method": "POST",
         "status": 200,
         "content_type": "text/html; charset=UTF-8",
-        "bytes": 53110,
+        "bytes": 54558,
         "decoded_charset": "utf-8",
-        "event_score": 29,
+        "event_score": 33,
         "cookie_names": [
           "WMONID",
           "JSESSIONID"
@@ -79,32 +30,32 @@
         },
         "bootstrap": {
           "status": 200,
-          "bytes": 53110,
+          "bytes": 54558,
           "decoded_charset": "utf-8",
-          "event_score": 29
+          "event_score": 33
         }
       },
       "parse": {
         "ok": true,
-        "anchors_total": 87,
-        "anchors_matched": 29,
-        "events": 29,
+        "anchors_total": 91,
+        "anchors_matched": 33,
+        "events": 33,
         "sample_matched_texts": [
-          "코동원파츠 [시작]",
-          "코바로팜 [시작]",
-          "코상지건설 [시작]",
-          "코넥스아이 [시작]",
-          "코동원파츠 [종료]",
-          "코바로팜 [종료]",
-          "코상지건설 [종료]",
-          "코넥스아이 [종료]",
-          "기스탁키퍼 [종료]",
-          "코영광와이케이엠씨 [시작]",
-          "코영광와이케이엠씨 [종료]",
-          "코옵토닉스 [시작]",
-          "코에이엘로봇 [시작]",
-          "코옵토닉스 [종료]",
-          "유삼성바이오로직스 [시작]"
+          "기엔키화이트햇 [시작]",
+          "기엔키화이트햇 [종료]",
+          "기우리투자제1호기업인수목적 [시작]",
+          "기우리투자제1호기업인수목적 [종료]",
+          "기이노보테라퓨틱스 [시작]",
+          "기마더스제약 [시작]",
+          "기이노보테라퓨틱스 [종료]",
+          "기다비오 [시작]",
+          "기마더스제약 [종료]",
+          "기인터엑스 [시작]",
+          "기다비오 [종료]",
+          "코아이에이 [시작]",
+          "기인터엑스 [종료]",
+          "기데스틴파워 [시작]",
+          "코아이에이 [종료]"
         ]
       }
     },
@@ -115,9 +66,9 @@
         "method": "POST",
         "status": 200,
         "content_type": "text/html; charset=UTF-8",
-        "bytes": 53110,
+        "bytes": 54558,
         "decoded_charset": "utf-8",
-        "event_score": 29,
+        "event_score": 33,
         "cookie_names": [
           "WMONID",
           "JSESSIONID"
@@ -128,141 +79,155 @@
         },
         "bootstrap": {
           "status": 200,
-          "bytes": 53110,
+          "bytes": 54558,
           "decoded_charset": "utf-8",
-          "event_score": 29
+          "event_score": 33
         }
       },
       "parse": {
         "ok": true,
-        "anchors_total": 87,
-        "anchors_matched": 29,
-        "events": 29,
+        "anchors_total": 91,
+        "anchors_matched": 33,
+        "events": 33,
         "sample_matched_texts": [
-          "코동원파츠 [시작]",
-          "코바로팜 [시작]",
-          "코상지건설 [시작]",
-          "코넥스아이 [시작]",
-          "코동원파츠 [종료]",
-          "코바로팜 [종료]",
-          "코상지건설 [종료]",
-          "코넥스아이 [종료]",
-          "기스탁키퍼 [종료]",
-          "코영광와이케이엠씨 [시작]",
-          "코영광와이케이엠씨 [종료]",
-          "코옵토닉스 [시작]",
-          "코에이엘로봇 [시작]",
-          "코옵토닉스 [종료]",
-          "유삼성바이오로직스 [시작]"
+          "기엔키화이트햇 [시작]",
+          "기엔키화이트햇 [종료]",
+          "기우리투자제1호기업인수목적 [시작]",
+          "기우리투자제1호기업인수목적 [종료]",
+          "기이노보테라퓨틱스 [시작]",
+          "기마더스제약 [시작]",
+          "기이노보테라퓨틱스 [종료]",
+          "기다비오 [시작]",
+          "기마더스제약 [종료]",
+          "기인터엑스 [시작]",
+          "기다비오 [종료]",
+          "코아이에이 [시작]",
+          "기인터엑스 [종료]",
+          "기데스틴파워 [시작]",
+          "코아이에이 [종료]"
         ]
       }
     }
   ],
   "_classify_debug": [
     {
-      "corp_name": "동원파츠",
-      "rcpNo": "20261030000113",
+      "corp_name": "엔키화이트햇",
+      "rcpNo": "20261130001191",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000113"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001191"
     },
     {
-      "corp_name": "바로팜",
-      "rcpNo": "20261030000396",
+      "corp_name": "우리투자제1호기업인수목적",
+      "rcpNo": "20261130001296",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000396"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001296"
     },
     {
-      "corp_name": "상지건설",
-      "rcpNo": "20261029000422",
+      "corp_name": "이노보테라퓨틱스",
+      "rcpNo": "20261109000160",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029000422"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109000160"
     },
     {
-      "corp_name": "넥스아이",
-      "rcpNo": "20261030000467",
+      "corp_name": "마더스제약",
+      "rcpNo": "20261125000378",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000467"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000378"
     },
     {
-      "corp_name": "영광와이케이엠씨",
-      "rcpNo": "20261103000312",
+      "corp_name": "다비오",
+      "rcpNo": "20261125000586",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000312"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000586"
     },
     {
-      "corp_name": "옵토닉스",
-      "rcpNo": "20261029000504",
+      "corp_name": "인터엑스",
+      "rcpNo": "20261118000136",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029000504"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000136"
     },
     {
-      "corp_name": "에이엘로봇",
-      "rcpNo": "20261104000314",
+      "corp_name": "아이에이",
+      "rcpNo": "20261015000431",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261104000314"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261015000431"
     },
     {
-      "corp_name": "삼성바이오로직스",
-      "rcpNo": "20261105000415",
+      "corp_name": "데스틴파워",
+      "rcpNo": "20261201000242",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105000415"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000242"
     },
     {
-      "corp_name": "하나에어로",
-      "rcpNo": "20261109000163",
+      "corp_name": "KTE",
+      "rcpNo": "20261112000690",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109000163"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000690"
     },
     {
-      "corp_name": "엠비디",
-      "rcpNo": "20261110000253",
+      "corp_name": "엠디에스코리아",
+      "rcpNo": "20261117000221",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000253"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000221"
     },
     {
-      "corp_name": "유캐스트",
-      "rcpNo": "20261117000109",
+      "corp_name": "제논",
+      "rcpNo": "20261113001531",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000109"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001531"
     },
     {
-      "corp_name": "신영해피투모로우제12호기업인수목적",
-      "rcpNo": "20261123000371",
+      "corp_name": "태석광학",
+      "rcpNo": "20261112000748",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000371"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000748"
     },
     {
-      "corp_name": "이렘",
-      "rcpNo": "20261123000256",
+      "corp_name": "이나인페이",
+      "rcpNo": "20261117000140",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000256"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000140"
     },
     {
-      "corp_name": "큐리언트",
-      "rcpNo": "20261123000305",
+      "corp_name": "범한메카텍",
+      "rcpNo": "20261124000540",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000305"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000540"
+    },
+    {
+      "corp_name": "피지티",
+      "rcpNo": "20261120000538",
+      "type": "unknown",
+      "reason": "viewDoc params not found",
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000538"
+    },
+    {
+      "corp_name": "뷰노",
+      "rcpNo": "20261028000411",
+      "type": "unknown",
+      "reason": "viewDoc params not found",
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028000411"
     },
     {
       "corp_name": "스탁키퍼",
-      "rcpNo": "20261007000370",
+      "rcpNo": "20261126000435",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261007000370"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000435"
     }
   ]
 }
