@@ -2,11 +2,11 @@
   "ok": true,
   "source": "dart-dsac008(calendar) + classify-by-filing(viewer.do) + mode-filter",
   "range": {
-    "start": "2026-12-01",
-    "end": "2027-01-15"
+    "start": "2026-12-04",
+    "end": "2027-01-18"
   },
   "mode": "ipo",
-  "last_updated_kst": "2026-12-01",
+  "last_updated_kst": "2026-12-04",
   "count": 0,
   "items": [],
   "_debug": [
@@ -17,7 +17,7 @@
         "method": "POST",
         "status": 200,
         "content_type": "text/html; charset=UTF-8",
-        "bytes": 54558,
+        "bytes": 54689,
         "decoded_charset": "utf-8",
         "event_score": 33,
         "cookie_names": [
@@ -30,7 +30,7 @@
         },
         "bootstrap": {
           "status": 200,
-          "bytes": 54558,
+          "bytes": 54689,
           "decoded_charset": "utf-8",
           "event_score": 33
         }
@@ -66,7 +66,7 @@
         "method": "POST",
         "status": 200,
         "content_type": "text/html; charset=UTF-8",
-        "bytes": 54558,
+        "bytes": 54689,
         "decoded_charset": "utf-8",
         "event_score": 33,
         "cookie_names": [
@@ -79,7 +79,7 @@
         },
         "bootstrap": {
           "status": 200,
-          "bytes": 54558,
+          "bytes": 54689,
           "decoded_charset": "utf-8",
           "event_score": 33
         }
@@ -110,20 +110,6 @@
     }
   ],
   "_classify_debug": [
-    {
-      "corp_name": "엔키화이트햇",
-      "rcpNo": "20261130001191",
-      "type": "unknown",
-      "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001191"
-    },
-    {
-      "corp_name": "우리투자제1호기업인수목적",
-      "rcpNo": "20261130001296",
-      "type": "unknown",
-      "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001296"
-    },
     {
       "corp_name": "이노보테라퓨틱스",
       "rcpNo": "20261109000160",
@@ -175,10 +161,10 @@
     },
     {
       "corp_name": "엠디에스코리아",
-      "rcpNo": "20261117000221",
+      "rcpNo": "20261203000078",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000221"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000078"
     },
     {
       "corp_name": "제논",
@@ -186,13 +172,6 @@
       "type": "unknown",
       "reason": "viewDoc params not found",
       "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001531"
-    },
-    {
-      "corp_name": "태석광학",
-      "rcpNo": "20261112000748",
-      "type": "unknown",
-      "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000748"
     },
     {
       "corp_name": "이나인페이",
@@ -228,6 +207,27 @@
       "type": "unknown",
       "reason": "viewDoc params not found",
       "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000435"
+    },
+    {
+      "corp_name": "엣지파운드리",
+      "rcpNo": "20261202000358",
+      "type": "unknown",
+      "reason": "viewDoc params not found",
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000358"
+    },
+    {
+      "corp_name": "엔키화이트햇",
+      "rcpNo": "20261130001191",
+      "type": "unknown",
+      "reason": "viewDoc params not found",
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001191"
+    },
+    {
+      "corp_name": "우리투자제1호기업인수목적",
+      "rcpNo": "20261130001296",
+      "type": "unknown",
+      "reason": "viewDoc params not found",
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001296"
     }
   ]
 }
