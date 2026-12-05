@@ -2,11 +2,11 @@
   "ok": true,
   "source": "dart-dsac008(calendar) + classify-by-filing(viewer.do) + mode-filter",
   "range": {
-    "start": "2026-12-04",
-    "end": "2027-01-18"
+    "start": "2026-12-05",
+    "end": "2027-01-19"
   },
   "mode": "ipo",
-  "last_updated_kst": "2026-12-04",
+  "last_updated_kst": "2026-12-05",
   "count": 0,
   "items": [],
   "_debug": [
@@ -17,9 +17,9 @@
         "method": "POST",
         "status": 200,
         "content_type": "text/html; charset=UTF-8",
-        "bytes": 54689,
+        "bytes": 53742,
         "decoded_charset": "utf-8",
-        "event_score": 33,
+        "event_score": 31,
         "cookie_names": [
           "WMONID",
           "JSESSIONID"
@@ -30,24 +30,22 @@
         },
         "bootstrap": {
           "status": 200,
-          "bytes": 54689,
+          "bytes": 53742,
           "decoded_charset": "utf-8",
-          "event_score": 33
+          "event_score": 31
         }
       },
       "parse": {
         "ok": true,
-        "anchors_total": 91,
-        "anchors_matched": 33,
-        "events": 33,
+        "anchors_total": 89,
+        "anchors_matched": 31,
+        "events": 31,
         "sample_matched_texts": [
           "기엔키화이트햇 [시작]",
           "기엔키화이트햇 [종료]",
           "기우리투자제1호기업인수목적 [시작]",
           "기우리투자제1호기업인수목적 [종료]",
-          "기이노보테라퓨틱스 [시작]",
           "기마더스제약 [시작]",
-          "기이노보테라퓨틱스 [종료]",
           "기다비오 [시작]",
           "기마더스제약 [종료]",
           "기인터엑스 [시작]",
@@ -55,7 +53,9 @@
           "코아이에이 [시작]",
           "기인터엑스 [종료]",
           "기데스틴파워 [시작]",
-          "코아이에이 [종료]"
+          "코아이에이 [종료]",
+          "기KTE [시작]",
+          "기데스틴파워 [종료]"
         ]
       }
     },
@@ -66,9 +66,9 @@
         "method": "POST",
         "status": 200,
         "content_type": "text/html; charset=UTF-8",
-        "bytes": 54689,
+        "bytes": 53742,
         "decoded_charset": "utf-8",
-        "event_score": 33,
+        "event_score": 31,
         "cookie_names": [
           "WMONID",
           "JSESSIONID"
@@ -79,24 +79,22 @@
         },
         "bootstrap": {
           "status": 200,
-          "bytes": 54689,
+          "bytes": 53742,
           "decoded_charset": "utf-8",
-          "event_score": 33
+          "event_score": 31
         }
       },
       "parse": {
         "ok": true,
-        "anchors_total": 91,
-        "anchors_matched": 33,
-        "events": 33,
+        "anchors_total": 89,
+        "anchors_matched": 31,
+        "events": 31,
         "sample_matched_texts": [
           "기엔키화이트햇 [시작]",
           "기엔키화이트햇 [종료]",
           "기우리투자제1호기업인수목적 [시작]",
           "기우리투자제1호기업인수목적 [종료]",
-          "기이노보테라퓨틱스 [시작]",
           "기마더스제약 [시작]",
-          "기이노보테라퓨틱스 [종료]",
           "기다비오 [시작]",
           "기마더스제약 [종료]",
           "기인터엑스 [시작]",
@@ -104,19 +102,14 @@
           "코아이에이 [시작]",
           "기인터엑스 [종료]",
           "기데스틴파워 [시작]",
-          "코아이에이 [종료]"
+          "코아이에이 [종료]",
+          "기KTE [시작]",
+          "기데스틴파워 [종료]"
         ]
       }
     }
   ],
   "_classify_debug": [
-    {
-      "corp_name": "이노보테라퓨틱스",
-      "rcpNo": "20261109000160",
-      "type": "unknown",
-      "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109000160"
-    },
     {
       "corp_name": "마더스제약",
       "rcpNo": "20261125000378",
