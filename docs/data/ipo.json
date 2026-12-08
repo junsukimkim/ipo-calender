@@ -2,11 +2,11 @@
   "ok": true,
   "source": "dart-dsac008(calendar) + classify-by-filing(viewer.do) + mode-filter",
   "range": {
-    "start": "2026-12-05",
-    "end": "2027-01-19"
+    "start": "2026-12-08",
+    "end": "2027-01-22"
   },
   "mode": "ipo",
-  "last_updated_kst": "2026-12-05",
+  "last_updated_kst": "2026-12-08",
   "count": 0,
   "items": [],
   "_debug": [
@@ -17,9 +17,9 @@
         "method": "POST",
         "status": 200,
         "content_type": "text/html; charset=UTF-8",
-        "bytes": 53742,
+        "bytes": 51106,
         "decoded_charset": "utf-8",
-        "event_score": 31,
+        "event_score": 25,
         "cookie_names": [
           "WMONID",
           "JSESSIONID"
@@ -30,24 +30,22 @@
         },
         "bootstrap": {
           "status": 200,
-          "bytes": 53742,
+          "bytes": 51106,
           "decoded_charset": "utf-8",
-          "event_score": 31
+          "event_score": 25
         }
       },
       "parse": {
         "ok": true,
-        "anchors_total": 89,
-        "anchors_matched": 31,
-        "events": 31,
+        "anchors_total": 83,
+        "anchors_matched": 25,
+        "events": 25,
         "sample_matched_texts": [
           "기엔키화이트햇 [시작]",
           "기엔키화이트햇 [종료]",
           "기우리투자제1호기업인수목적 [시작]",
           "기우리투자제1호기업인수목적 [종료]",
-          "기마더스제약 [시작]",
           "기다비오 [시작]",
-          "기마더스제약 [종료]",
           "기인터엑스 [시작]",
           "기다비오 [종료]",
           "코아이에이 [시작]",
@@ -55,7 +53,9 @@
           "기데스틴파워 [시작]",
           "코아이에이 [종료]",
           "기KTE [시작]",
-          "기데스틴파워 [종료]"
+          "기데스틴파워 [종료]",
+          "기엠디에스코리아 [시작]",
+          "기제논 [시작]"
         ]
       }
     },
@@ -66,9 +66,9 @@
         "method": "POST",
         "status": 200,
         "content_type": "text/html; charset=UTF-8",
-        "bytes": 53742,
+        "bytes": 51106,
         "decoded_charset": "utf-8",
-        "event_score": 31,
+        "event_score": 25,
         "cookie_names": [
           "WMONID",
           "JSESSIONID"
@@ -79,24 +79,22 @@
         },
         "bootstrap": {
           "status": 200,
-          "bytes": 53742,
+          "bytes": 51106,
           "decoded_charset": "utf-8",
-          "event_score": 31
+          "event_score": 25
         }
       },
       "parse": {
         "ok": true,
-        "anchors_total": 89,
-        "anchors_matched": 31,
-        "events": 31,
+        "anchors_total": 83,
+        "anchors_matched": 25,
+        "events": 25,
         "sample_matched_texts": [
           "기엔키화이트햇 [시작]",
           "기엔키화이트햇 [종료]",
           "기우리투자제1호기업인수목적 [시작]",
           "기우리투자제1호기업인수목적 [종료]",
-          "기마더스제약 [시작]",
           "기다비오 [시작]",
-          "기마더스제약 [종료]",
           "기인터엑스 [시작]",
           "기다비오 [종료]",
           "코아이에이 [시작]",
@@ -104,32 +102,27 @@
           "기데스틴파워 [시작]",
           "코아이에이 [종료]",
           "기KTE [시작]",
-          "기데스틴파워 [종료]"
+          "기데스틴파워 [종료]",
+          "기엠디에스코리아 [시작]",
+          "기제논 [시작]"
         ]
       }
     }
   ],
   "_classify_debug": [
     {
-      "corp_name": "마더스제약",
-      "rcpNo": "20261125000378",
-      "type": "unknown",
-      "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000378"
-    },
-    {
       "corp_name": "다비오",
-      "rcpNo": "20261125000586",
+      "rcpNo": "20261208000291",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000586"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000291"
     },
     {
       "corp_name": "인터엑스",
-      "rcpNo": "20261118000136",
+      "rcpNo": "20261208000137",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000136"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208000137"
     },
     {
       "corp_name": "아이에이",
@@ -167,25 +160,11 @@
       "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001531"
     },
     {
-      "corp_name": "이나인페이",
-      "rcpNo": "20261117000140",
-      "type": "unknown",
-      "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000140"
-    },
-    {
-      "corp_name": "범한메카텍",
-      "rcpNo": "20261124000540",
-      "type": "unknown",
-      "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000540"
-    },
-    {
       "corp_name": "피지티",
-      "rcpNo": "20261120000538",
+      "rcpNo": "20261207000174",
       "type": "unknown",
       "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000538"
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000174"
     },
     {
       "corp_name": "뷰노",
