@@ -2,11 +2,11 @@
   "ok": true,
   "source": "dart-dsac008(calendar) + classify-by-filing(viewer.do) + mode-filter",
   "range": {
-    "start": "2026-12-12",
-    "end": "2027-01-26"
+    "start": "2026-12-16",
+    "end": "2027-01-30"
   },
   "mode": "ipo",
-  "last_updated_kst": "2026-12-12",
+  "last_updated_kst": "2026-12-16",
   "count": 0,
   "items": [],
   "_debug": [
@@ -17,7 +17,7 @@
         "method": "POST",
         "status": 200,
         "content_type": "text/html; charset=UTF-8",
-        "bytes": 50350,
+        "bytes": 50312,
         "decoded_charset": "utf-8",
         "event_score": 23,
         "cookie_names": [
@@ -30,7 +30,7 @@
         },
         "bootstrap": {
           "status": 200,
-          "bytes": 50350,
+          "bytes": 50312,
           "decoded_charset": "utf-8",
           "event_score": 23
         }
@@ -43,8 +43,8 @@
         "sample_matched_texts": [
           "코엔키화이트햇 [시작]",
           "코엔키화이트햇 [종료]",
-          "기우리투자제1호기업인수목적 [시작]",
-          "기우리투자제1호기업인수목적 [종료]",
+          "코우리투자제1호스팩 [시작]",
+          "코우리투자제1호스팩 [종료]",
           "기다비오 [시작]",
           "기인터엑스 [시작]",
           "기다비오 [종료]",
@@ -66,7 +66,7 @@
         "method": "POST",
         "status": 200,
         "content_type": "text/html; charset=UTF-8",
-        "bytes": 50350,
+        "bytes": 50312,
         "decoded_charset": "utf-8",
         "event_score": 23,
         "cookie_names": [
@@ -79,7 +79,7 @@
         },
         "bootstrap": {
           "status": 200,
-          "bytes": 50350,
+          "bytes": 50312,
           "decoded_charset": "utf-8",
           "event_score": 23
         }
@@ -92,8 +92,8 @@
         "sample_matched_texts": [
           "코엔키화이트햇 [시작]",
           "코엔키화이트햇 [종료]",
-          "기우리투자제1호기업인수목적 [시작]",
-          "기우리투자제1호기업인수목적 [종료]",
+          "코우리투자제1호스팩 [시작]",
+          "코우리투자제1호스팩 [종료]",
           "기다비오 [시작]",
           "기인터엑스 [시작]",
           "기다비오 [종료]",
@@ -110,20 +110,6 @@
     }
   ],
   "_classify_debug": [
-    {
-      "corp_name": "엠디에스코리아",
-      "rcpNo": "20261211000512",
-      "type": "unknown",
-      "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000512"
-    },
-    {
-      "corp_name": "제논",
-      "rcpNo": "20261211000401",
-      "type": "unknown",
-      "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000401"
-    },
     {
       "corp_name": "피지티",
       "rcpNo": "20261207000174",
@@ -160,7 +146,7 @@
       "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001191"
     },
     {
-      "corp_name": "우리투자제1호기업인수목적",
+      "corp_name": "우리투자제1호스팩",
       "rcpNo": "20261130001296",
       "type": "unknown",
       "reason": "viewDoc params not found",
@@ -193,6 +179,20 @@
       "type": "unknown",
       "reason": "viewDoc params not found",
       "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000521"
+    },
+    {
+      "corp_name": "엠디에스코리아",
+      "rcpNo": "20261211000512",
+      "type": "unknown",
+      "reason": "viewDoc params not found",
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000512"
+    },
+    {
+      "corp_name": "제논",
+      "rcpNo": "20261211000401",
+      "type": "unknown",
+      "reason": "viewDoc params not found",
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000401"
     }
   ]
 }
