@@ -2,11 +2,11 @@
   "ok": true,
   "source": "dart-dsac008(calendar) + classify-by-filing(viewer.do) + mode-filter",
   "range": {
-    "start": "2026-12-17",
-    "end": "2027-01-31"
+    "start": "2026-12-19",
+    "end": "2027-02-02"
   },
   "mode": "ipo",
-  "last_updated_kst": "2026-12-17",
+  "last_updated_kst": "2026-12-19",
   "count": 0,
   "items": [],
   "_debug": [
@@ -17,7 +17,7 @@
         "method": "POST",
         "status": 200,
         "content_type": "text/html; charset=UTF-8",
-        "bytes": 49425,
+        "bytes": 49435,
         "decoded_charset": "utf-8",
         "event_score": 21,
         "cookie_names": [
@@ -30,7 +30,7 @@
         },
         "bootstrap": {
           "status": 200,
-          "bytes": 49425,
+          "bytes": 49435,
           "decoded_charset": "utf-8",
           "event_score": 21
         }
@@ -45,9 +45,9 @@
           "코엔키화이트햇 [종료]",
           "코우리투자제1호스팩 [시작]",
           "코우리투자제1호스팩 [종료]",
-          "기다비오 [시작]",
+          "코다비오 [시작]",
           "기인터엑스 [시작]",
-          "기다비오 [종료]",
+          "코다비오 [종료]",
           "코아이에이 [시작]",
           "기인터엑스 [종료]",
           "기데스틴파워 [시작]",
@@ -66,7 +66,7 @@
         "method": "POST",
         "status": 200,
         "content_type": "text/html; charset=UTF-8",
-        "bytes": 49425,
+        "bytes": 49435,
         "decoded_charset": "utf-8",
         "event_score": 21,
         "cookie_names": [
@@ -79,7 +79,7 @@
         },
         "bootstrap": {
           "status": 200,
-          "bytes": 49425,
+          "bytes": 49435,
           "decoded_charset": "utf-8",
           "event_score": 21
         }
@@ -94,9 +94,58 @@
           "코엔키화이트햇 [종료]",
           "코우리투자제1호스팩 [시작]",
           "코우리투자제1호스팩 [종료]",
-          "기다비오 [시작]",
+          "코다비오 [시작]",
           "기인터엑스 [시작]",
-          "기다비오 [종료]",
+          "코다비오 [종료]",
+          "코아이에이 [시작]",
+          "기인터엑스 [종료]",
+          "기데스틴파워 [시작]",
+          "코아이에이 [종료]",
+          "기데스틴파워 [종료]",
+          "기엠디에스코리아 [시작]",
+          "기제논 [시작]",
+          "기엠디에스코리아 [종료]"
+        ]
+      }
+    },
+    {
+      "y": 2027,
+      "m": 2,
+      "fetch": {
+        "method": "POST",
+        "status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 49435,
+        "decoded_charset": "utf-8",
+        "event_score": 21,
+        "cookie_names": [
+          "WMONID",
+          "JSESSIONID"
+        ],
+        "requested": {
+          "y": 2027,
+          "m": 2
+        },
+        "bootstrap": {
+          "status": 200,
+          "bytes": 49435,
+          "decoded_charset": "utf-8",
+          "event_score": 21
+        }
+      },
+      "parse": {
+        "ok": true,
+        "anchors_total": 79,
+        "anchors_matched": 21,
+        "events": 21,
+        "sample_matched_texts": [
+          "코엔키화이트햇 [시작]",
+          "코엔키화이트햇 [종료]",
+          "코우리투자제1호스팩 [시작]",
+          "코우리투자제1호스팩 [종료]",
+          "코다비오 [시작]",
+          "기인터엑스 [시작]",
+          "코다비오 [종료]",
           "코아이에이 [시작]",
           "기인터엑스 [종료]",
           "기데스틴파워 [시작]",
@@ -110,20 +159,6 @@
     }
   ],
   "_classify_debug": [
-    {
-      "corp_name": "뷰노",
-      "rcpNo": "20261028000411",
-      "type": "unknown",
-      "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028000411"
-    },
-    {
-      "corp_name": "스탁키퍼",
-      "rcpNo": "20261126000435",
-      "type": "unknown",
-      "reason": "viewDoc params not found",
-      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000435"
-    },
     {
       "corp_name": "엣지파운드리",
       "rcpNo": "20261202000358",
@@ -186,6 +221,20 @@
       "type": "unknown",
       "reason": "viewDoc params not found",
       "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000401"
+    },
+    {
+      "corp_name": "뷰노",
+      "rcpNo": "20261028000411",
+      "type": "unknown",
+      "reason": "viewDoc params not found",
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028000411"
+    },
+    {
+      "corp_name": "스탁키퍼",
+      "rcpNo": "20261126000435",
+      "type": "unknown",
+      "reason": "viewDoc params not found",
+      "dsaf_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000435"
     }
   ]
 }
