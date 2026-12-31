@@ -2,11 +2,11 @@
   "ok": true,
   "source": "dart-dsac008(calendar) + classify-by-filing(viewer.do) + mode-filter",
   "range": {
-    "start": "2026-12-29",
-    "end": "2027-02-12"
+    "start": "2026-12-31",
+    "end": "2027-02-14"
   },
   "mode": "ipo",
-  "last_updated_kst": "2026-12-29",
+  "last_updated_kst": "2026-12-31",
   "count": 0,
   "items": [],
   "_debug": [
